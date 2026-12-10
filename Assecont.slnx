@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="assecont.client/assecont.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="Assecont.Server/Assecont.Server.csproj" />
+</Solution>
